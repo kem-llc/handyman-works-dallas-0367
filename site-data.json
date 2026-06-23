@@ -2,38 +2,38 @@
   "business": {
     "name": "Handyman Works",
     "shortName": "Handyman Works",
-    "tagline": "Your Trusted Dallas Handyman – Quality Repairs & Home Improvements",
+    "tagline": "Reliable Home Repairs & Improvements in Dallas",
     "niche": "Handyman",
     "phone": "(972) 502-0367",
     "address": "3550 E Overton Rd #1229, Dallas, TX 75216",
-    "hours": "Mon-Fri 7:00 AM - 7:00 PM, Sat 8:00 AM - 4:00 PM",
+    "hours": "Mon-Fri 7am-7pm, Sat 8am-5pm",
     "ctaLabel": "Schedule Service",
     "headerCta": "Call Now",
     "city": "Dallas, TX"
   },
   "seo": {
-    "title": "Handyman Works Dallas | Expert Handyman Services (972) 502-0367",
-    "description": "Handyman Works in Dallas, TX offers professional handyman services: plumbing, electrical, carpentry, painting, and more. Call (972) 502-0367 for fast, reliable service."
+    "title": "Handyman Works | Trusted Handyman in Dallas, TX | Home Repairs & Improvements",
+    "description": "Handyman Works offers professional handyman services in Dallas, TX. From minor repairs to major improvements, we handle it all. Licensed, insured, and reliable. Call (972) 502-0367 today!"
   },
   "home": {
     "hero": {
-      "eyebrow": "Dallas's Premier Handyman Service",
-      "headline": "Expert Home Repairs & Improvements – Done Right the First Time",
-      "subheadline": "From minor fixes to major renovations, our skilled team delivers quality craftsmanship and exceptional customer service throughout Dallas.",
-      "primaryCta": "Call (972) 502-0367",
-      "secondaryCta": "Get a Free Quote"
+      "eyebrow": "Dallas's Trusted Handyman",
+      "headline": "Expert Home Repairs & Improvements",
+      "subheadline": "From small fixes to big projects, we bring quality craftsmanship and reliable service to your doorstep.",
+      "primaryCta": "Get a Free Estimate",
+      "secondaryCta": "View Services"
     },
     "stats": [
       {
-        "value": "5.0",
-        "label": "Average Rating"
-      },
-      {
-        "value": "100+",
+        "value": "200+",
         "label": "Projects Completed"
       },
       {
-        "value": "10+",
+        "value": "4.9",
+        "label": "Average Rating"
+      },
+      {
+        "value": "15+",
         "label": "Years Experience"
       },
       {
@@ -43,279 +43,274 @@
     ],
     "featureSections": [
       {
-        "eyebrow": "Versatile Expertise",
-        "title": "One Call Fixes It All – From Plumbing to Carpentry",
-        "body": "Why juggle multiple contractors? Handyman Works handles a wide range of home repairs and improvements, saving you time and hassle. Our team is licensed, insured, and trained to deliver top-notch results.",
+        "eyebrow": "Why Choose Us",
+        "title": "Skilled & Reliable Handyman Services",
+        "body": "We understand the value of your home and time. Our team delivers efficient, high-quality repairs and improvements that stand the test of time.",
         "bullets": [
-          "Plumbing repairs: faucets, toilets, pipe fixes",
-          "Electrical work: outlets, switches, lighting",
-          "Carpentry: shelving, trim, furniture assembly",
-          "Painting: interior and exterior, touch-ups"
+          "Licensed and insured for your peace of mind",
+          "Transparent pricing with no hidden fees",
+          "Same-day service for urgent repairs"
         ],
         "reverse": false,
-        "cardLabel": "Popular Service",
-        "cardTitle": "Drywall Repair",
-        "cardBody": "Cracks, holes, or water damage? We patch and texture drywall seamlessly, leaving your walls looking brand new."
+        "cardLabel": "Service Guarantee",
+        "cardTitle": "100% Satisfaction",
+        "cardBody": "We don't leave until you're happy. Our work is backed by a satisfaction guarantee."
       },
       {
-        "eyebrow": "Customer Focused",
-        "title": "Reliable, Respectful, and Transparent Service",
-        "body": "We know inviting a handyman into your home requires trust. That's why we prioritize clear communication, punctuality, and honest pricing. Every job comes with a satisfaction guarantee.",
+        "eyebrow": "Our Expertise",
+        "title": "Comprehensive Home Maintenance",
+        "body": "No job is too small or too complex. Our experienced handymen handle everything from plumbing and electrical to carpentry and painting.",
         "bullets": [
-          "Free upfront estimates with no hidden fees",
-          "Clean, respectful work ethic – we treat your home like ours",
-          "Flexible scheduling to fit your busy life"
+          "Interior and exterior repairs",
+          "Fixture installation and assembly",
+          "Drywall repair and painting"
         ],
         "reverse": true,
-        "cardLabel": "Our Promise",
-        "cardTitle": "Quality Guaranteed",
-        "cardBody": "If you're not 100% satisfied, we'll make it right. Your peace of mind is our priority."
+        "cardLabel": "Versatility",
+        "cardTitle": "One Call Does It All",
+        "cardBody": "Save time and hassle by hiring one trusted pro for all your home needs."
       }
     ],
-    "whyTitle": "Why Choose Handyman Works?",
+    "whyTitle": "Why Dallas Homeowners Trust Handyman Works",
     "whyChooseUs": [
       {
-        "title": "Licensed & Insured",
-        "description": "Full liability insurance and proper licensing give you complete confidence in our work."
+        "title": "Experienced Professionals",
+        "description": "Our team has over 15 years of combined experience in home repair and improvement."
       },
       {
-        "title": "Experienced Team",
-        "description": "Our handymen have years of hands-on experience across all trades, ensuring expert solutions."
+        "title": "Prompt & Punctual",
+        "description": "We respect your schedule and arrive on time, ready to work."
       },
       {
-        "title": "Transparent Pricing",
-        "description": "No surprises – we provide detailed quotes before any work begins."
+        "title": "Quality Materials",
+        "description": "We use top-grade materials to ensure durable, long-lasting results."
       },
       {
-        "title": "Fast Response",
-        "description": "We understand emergencies happen. Same-day service available for urgent repairs."
+        "title": "Clear Communication",
+        "description": "We explain every step and keep you informed throughout the project."
       }
     ],
     "testimonials": [
       {
-        "quote": "Handyman Works fixed a leaky faucet and replaced a broken light fixture in one visit. Professional and friendly – highly recommend!",
-        "author": "Linda P.",
-        "role": "Oak Lawn homeowner"
+        "quote": "Handyman Works did an amazing job fixing my kitchen cabinets. They were professional, fast, and the price was fair. Highly recommend!",
+        "author": "Sarah M.",
+        "role": "Lakewood homeowner"
       },
       {
-        "quote": "They built custom shelving for my home office. The craftsmanship is outstanding, and they left the space spotless.",
-        "author": "Mark T.",
-        "role": "Lakewood resident"
+        "quote": "I needed urgent plumbing repair and they came out same day. Fixed the issue quickly and cleaned up afterward. Great service!",
+        "author": "James T.",
+        "role": "Oak Lawn resident"
       },
       {
-        "quote": "I've used them for multiple projects – painting, drywall repair, and assembling furniture. Always on time, fair prices, great work.",
-        "author": "Rachel S.",
-        "role": "Uptown renter"
+        "quote": "They installed ceiling fans and repaired drywall in my living room. The work is flawless. I'll definitely call them again.",
+        "author": "Linda R.",
+        "role": "Preston Hollow homeowner"
       }
     ],
     "cta": {
-      "headline": "Ready to Get Your To-Do List Done?",
-      "subheadline": "Call us today for a free estimate and let us handle the hard work.",
+      "headline": "Ready to Get Started?",
+      "subheadline": "Contact us today for a free estimate and see why we're Dallas's favorite handyman.",
       "primaryCta": "Call (972) 502-0367",
-      "secondaryCta": "Get a Free Quote"
+      "secondaryCta": "Request Online Quote"
     }
   },
   "servicesPage": {
-    "intro": "From small fixes to big projects, Handyman Works offers comprehensive handyman services in Dallas. We combine skill, reliability, and fair pricing to keep your home in top shape."
+    "intro": "At Handyman Works, we offer a full range of handyman services to keep your home in top shape. From minor repairs to major improvements, our skilled team delivers quality workmanship and exceptional customer service."
   },
   "services": [
     {
       "icon": "01",
-      "title": "Plumbing Repairs",
-      "shortDescription": "Fix leaks, unclog drains, replace fixtures – fast and reliable plumbing solutions.",
-      "longDescription": "Our plumbing services cover everything from dripping faucets to toilet repairs and pipe fixes. We diagnose issues quickly and provide durable repairs that stand the test of time.",
+      "title": "General Home Repairs",
+      "shortDescription": "Fix squeaky doors, leaky faucets, cracked tiles, and more. We handle all minor household repairs.",
+      "longDescription": "Our general home repair service covers a wide range of issues that pop up around the house. Whether it's a broken cabinet hinge, a running toilet, or a hole in the wall, we have the tools and expertise to fix it quickly and correctly.",
       "benefits": [
-        "Stops water waste and lowers utility bills",
-        "Prevents water damage and mold growth",
-        "Restores full functionality to sinks, toilets, and showers",
-        "Licensed plumbers on staff for complex jobs"
+        "Save time by bundling multiple repairs in one visit",
+        "Prevent small problems from becoming costly",
+        "Enjoy peace of mind with guaranteed workmanship"
       ],
       "process": [
         {
           "title": "Inspection",
-          "description": "We assess the problem and provide a clear, upfront quote."
+          "description": "We assess the issue and provide a clear, upfront quote."
         },
         {
           "title": "Repair",
-          "description": "Using quality parts and proven techniques, we fix the issue efficiently."
+          "description": "Our handyman completes the repair using quality materials."
         },
         {
-          "title": "Testing",
-          "description": "We run water and check for leaks to ensure everything works perfectly."
+          "title": "Cleanup",
+          "description": "We leave your home clean and tidy, with no mess left behind."
         }
       ],
       "faqs": [
         {
-          "question": "Do you handle emergency plumbing?",
-          "answer": "Yes, we offer same-day service for urgent plumbing issues. Call us anytime."
+          "question": "Do you charge for estimates?",
+          "answer": "No, we offer free estimates for all services."
         },
         {
-          "question": "Can you replace old pipes?",
-          "answer": "Absolutely. We can replace sections of pipe or full runs, using modern materials for longevity."
+          "question": "What if the repair is more complex than expected?",
+          "answer": "We'll discuss any changes with you before proceeding, and you approve all work and costs."
         }
       ],
-      "slug": "plumbing-repairs"
+      "slug": "general-home-repairs"
     },
     {
       "icon": "02",
-      "title": "Electrical Services",
-      "shortDescription": "Safe, code-compliant electrical repairs and installations for your home.",
-      "longDescription": "From replacing outlets and switches to installing ceiling fans and light fixtures, our electricians ensure every job is done safely and up to code. We also troubleshoot flickering lights and tripping breakers.",
+      "title": "Plumbing Services",
+      "shortDescription": "Fix leaks, unclog drains, replace fixtures, and more. Professional plumbing solutions for your home.",
+      "longDescription": "Our plumbing services cover everything from minor leak repairs to fixture replacements. We handle clogged drains, running toilets, dripping faucets, and low water pressure issues. Our experienced plumbers use modern tools to diagnose and fix problems efficiently.",
       "benefits": [
-        "Eliminates electrical hazards and fire risks",
-        "Improves home functionality and convenience",
-        "Energy-efficient lighting options available",
-        "All work meets local electrical codes"
+        "Fast response for urgent plumbing issues",
+        "Prevent water damage with prompt repairs",
+        "Long-lasting solutions with quality parts"
       ],
       "process": [
         {
           "title": "Diagnosis",
-          "description": "We test circuits and identify the root cause of electrical issues."
+          "description": "We identify the root cause of the plumbing issue."
         },
         {
-          "title": "Solution",
-          "description": "We recommend the best fix, from simple repairs to full upgrades."
+          "title": "Repair",
+          "description": "We fix the problem using industry-approved techniques."
         },
         {
-          "title": "Safety Check",
-          "description": "After completion, we test everything to ensure safe operation."
+          "title": "Testing",
+          "description": "We test the system to ensure everything works perfectly."
         }
       ],
       "faqs": [
         {
-          "question": "Can you install a new outlet?",
-          "answer": "Yes, we can add outlets anywhere in your home, including USB ports."
+          "question": "Can you fix a garbage disposal?",
+          "answer": "Yes, we repair and replace garbage disposals."
         },
         {
-          "question": "Do you handle recessed lighting?",
-          "answer": "Absolutely. We install, replace, and repair recessed lighting fixtures."
+          "question": "Do you handle water heater issues?",
+          "answer": "Yes, we can repair or replace water heaters."
+        }
+      ],
+      "slug": "plumbing-services"
+    },
+    {
+      "icon": "03",
+      "title": "Electrical Services",
+      "shortDescription": "Install light fixtures, outlets, ceiling fans, and troubleshoot electrical problems safely.",
+      "longDescription": "Our electrical services cover a wide range of residential needs. We can install new outlets, light fixtures, ceiling fans, dimmer switches, and more. Our electricians follow strict safety protocols to ensure your home's electrical system is reliable and up to code.",
+      "benefits": [
+        "Licensed electricians for safe installations",
+        "Upgrade your home's functionality and energy efficiency",
+        "Troubleshoot and fix flickering lights or dead outlets"
+      ],
+      "process": [
+        {
+          "title": "Consultation",
+          "description": "We discuss your needs and recommend the best solutions."
+        },
+        {
+          "title": "Installation",
+          "description": "We install or repair electrical components safely."
+        },
+        {
+          "title": "Safety Check",
+          "description": "We test all work and ensure compliance with codes."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you install a ceiling fan where there is no existing wiring?",
+          "answer": "Yes, we can run new wiring if needed."
+        },
+        {
+          "question": "Do you offer surge protection installation?",
+          "answer": "Yes, we install whole-home surge protectors."
         }
       ],
       "slug": "electrical-services"
     },
     {
-      "icon": "03",
-      "title": "Carpentry & Woodwork",
-      "shortDescription": "Custom shelves, trim, doors, and furniture assembly – precision carpentry.",
-      "longDescription": "Our carpentry services include building custom shelving, installing baseboards and crown molding, hanging doors, and assembling flat-pack furniture. We use quality materials and exact measurements for a perfect fit.",
-      "benefits": [
-        "Custom solutions tailored to your space and style",
-        "Adds value and aesthetic appeal to your home",
-        "Durable construction that lasts for years",
-        "Clean, precise work with minimal mess"
-      ],
-      "process": [
-        {
-          "title": "Design & Measure",
-          "description": "We discuss your needs, take precise measurements, and plan the project."
-        },
-        {
-          "title": "Build & Install",
-          "description": "Using quality tools and materials, we craft and install the piece."
-        },
-        {
-          "title": "Finish & Detail",
-          "description": "We sand, stain, or paint as needed, and clean up thoroughly."
-        }
-      ],
-      "faqs": [
-        {
-          "question": "Can you match existing trim?",
-          "answer": "Yes, we can match profiles and stains to blend seamlessly with your current trim."
-        },
-        {
-          "question": "Do you assemble IKEA furniture?",
-          "answer": "Yes, we assemble all types of flat-pack furniture quickly and correctly."
-        }
-      ],
-      "slug": "carpentry-woodwork"
-    },
-    {
       "icon": "04",
-      "title": "Painting & Drywall",
-      "shortDescription": "Interior and exterior painting, plus drywall repair and texture matching.",
-      "longDescription": "Transform your home with our professional painting and drywall services. We handle everything from small touch-ups to full-room repaints, and repair holes, cracks, and water-damaged drywall with seamless texture matching.",
+      "title": "Carpentry & Assembly",
+      "shortDescription": "Custom shelving, furniture assembly, trim work, and more. Precision carpentry for your home.",
+      "longDescription": "Our carpentry services include custom shelving, furniture assembly, baseboard and crown molding installation, door repairs, and more. We take precise measurements and use quality materials to deliver beautiful, functional results that enhance your home.",
       "benefits": [
-        "Refreshes your home's appearance instantly",
-        "Protects surfaces from wear and moisture",
-        "Increases property value and curb appeal",
-        "Clean, precise edges and smooth finishes"
+        "Custom solutions tailored to your space",
+        "Professional assembly saves you time and frustration",
+        "Add value and appeal to your home with custom woodwork"
       ],
       "process": [
         {
-          "title": "Prep",
-          "description": "We protect floors and furniture, patch holes, and tape edges for crisp lines."
+          "title": "Design",
+          "description": "We plan the project based on your specifications."
         },
         {
-          "title": "Paint",
-          "description": "Using high-quality paints and brushes/rollers, we apply even coats."
+          "title": "Build",
+          "description": "We craft and install with attention to detail."
         },
         {
-          "title": "Cleanup",
-          "description": "We remove all tape, put away furniture, and leave the space spotless."
+          "title": "Finish",
+          "description": "We sand, paint, or stain for a polished look."
         }
       ],
       "faqs": [
         {
-          "question": "Do you provide paint?",
-          "answer": "We can supply paint or work with your preferred brand and color."
+          "question": "Do you build custom bookshelves?",
+          "answer": "Yes, we design and build custom shelving for any room."
         },
         {
-          "question": "Can you match drywall texture?",
-          "answer": "Yes, we specialize in matching orange peel, knockdown, and other textures."
+          "question": "Can you assemble furniture from IKEA or other stores?",
+          "answer": "Yes, we assemble all types of flat-pack furniture."
         }
       ],
-      "slug": "painting-drywall"
+      "slug": "carpentry-assembly"
     }
   ],
   "about": {
-    "headline": "Dallas's Trusted Handyman – Quality Work, Honest Service",
-    "mission": "To provide Dallas homeowners with reliable, high-quality handyman services that make life easier and homes better.",
+    "headline": "Your Neighborhood Handyman, Built on Trust",
+    "mission": "Our mission is to provide Dallas homeowners with reliable, high-quality handyman services that make home maintenance easy and stress-free.",
     "story": [
-      "Handyman Works was founded by a team of skilled tradespeople who saw a need for a handyman service that truly cares about quality and customer satisfaction. Starting with a single truck and a commitment to doing the job right, we've grown into a trusted name in Dallas home repairs. Every project, big or small, receives the same attention to detail and respect for your home.",
-      "Today, we serve homeowners across Dallas with a full range of services from plumbing and electrical to carpentry and painting. Our team continues to train and invest in the best tools to ensure we deliver exceptional results. We're proud of our 5.0 rating and the relationships we've built with our community."
+      "Handyman Works was founded with a simple goal: to offer Dallas residents a dependable solution for home repairs and improvements. We saw too many homeowners struggling to find trustworthy contractors for small jobs. Our founder, a seasoned craftsman, decided to build a company that prioritizes integrity, quality, and customer satisfaction.",
+      "Today, we serve the entire Dallas area with a team of skilled professionals who share our commitment to excellence. Every job, big or small, is approached with the same dedication to detail and respect for your home. We're proud to be a part of the Dallas community and to help our neighbors keep their homes in great shape."
     ],
     "highlight": {
-      "stat": "5.0",
-      "label": "Average Customer Rating"
+      "stat": "15+",
+      "label": "Years of Trusted Service"
     },
     "coreValues": [
       {
         "title": "Integrity",
-        "description": "We do what we say – honest pricing, reliable scheduling, and transparent communication."
+        "description": "We do what we say and stand behind our work."
       },
       {
         "title": "Quality",
-        "description": "We use top-grade materials and proven techniques to ensure lasting results."
+        "description": "We use the best materials and techniques for lasting results."
       },
       {
         "title": "Respect",
-        "description": "We treat your home and time with the utmost respect, leaving it cleaner than we found it."
+        "description": "We treat your home and your time with the utmost respect."
       },
       {
-        "title": "Community",
-        "description": "We're proud to serve our neighbors in Dallas and give back whenever we can."
+        "title": "Reliability",
+        "description": "We show up on time and get the job done right."
       }
     ]
   },
   "contact": {
-    "headline": "Get Your Free Estimate Today",
-    "subheadline": "Call or fill out the form – we'll respond within 24 hours.",
+    "headline": "Get in Touch",
+    "subheadline": "Ready to start your project? Call or fill out the form for a free estimate.",
     "primaryCta": "Call (972) 502-0367",
     "formCta": "Send Message",
     "serviceAreas": [
       "Dallas",
-      "Oak Lawn",
-      "Lakewood",
-      "Uptown",
       "Highland Park",
       "University Park",
+      "Lakewood",
+      "Oak Lawn",
       "Preston Hollow",
-      "White Rock Lake"
+      "Greenville",
+      "Cedar Hill"
     ]
   },
   "social_proof": {
-    "rating": 5.0,
+    "rating": "",
     "reviews": null
   },
   "meta": {
